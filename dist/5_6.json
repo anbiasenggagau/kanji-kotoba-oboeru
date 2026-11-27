@@ -334,12 +334,12 @@
   },
   {
     "id": "N5.6.38",
-    "kanji": "生まれる",
+    "kanji": "生む/産む",
     "component": "",
-    "hiragana": "うまれる",
-    "enMeaning": "Be born",
-    "idMeaning": "Lahir",
-    "type": "KK Intransitif"
+    "hiragana": "うむ",
+    "enMeaning": "Give birth to / create",
+    "idMeaning": "Melahirkan / menciptakan",
+    "type": "KK Transitif"
   },
   {
     "id": "N5.6.39",

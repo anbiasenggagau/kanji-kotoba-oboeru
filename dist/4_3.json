@@ -172,7 +172,7 @@
   },
   {
     "id": "N4.3.20",
-    "kanji": "使用者",
+    "kanji": "使用者/利用者",
     "component": "",
     "hiragana": "しようしゃ",
     "enMeaning": "User / consumer",
@@ -964,12 +964,12 @@
   },
   {
     "id": "N4.3.108",
-    "kanji": "売り切れる",
+    "kanji": "品切れ",
     "component": "",
-    "hiragana": "うりきれる",
-    "enMeaning": "Be sold out",
-    "idMeaning": "Habis terjual",
-    "type": "KK Intransitif"
+    "hiragana": "しなぎれ",
+    "enMeaning": "Sold out / out of stock",
+    "idMeaning": "Habis terjual / stok habis",
+    "type": "Kata Benda"
   },
   {
     "id": "N4.3.109",
@@ -1054,11 +1054,11 @@
   },
   {
     "id": "N4.3.118",
-    "kanji": "利用者",
+    "kanji": "手動",
     "component": "",
-    "hiragana": "りようしゃ",
-    "enMeaning": "User",
-    "idMeaning": "Pengguna",
+    "hiragana": "しゅどう",
+    "enMeaning": "Manual operation / hand-operated",
+    "idMeaning": "Pengoperasian manual",
     "type": "Kata Benda"
   },
   {

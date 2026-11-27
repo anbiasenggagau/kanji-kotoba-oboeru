@@ -1,1 +1,347 @@
-[]
+[
+    {
+        "id": "N2.8.1",
+        "kanji": "下書き",
+        "component": "",
+        "hiragana": "したがき",
+        "enMeaning": "Draft / rough copy",
+        "idMeaning": "Draf / tulisan awal",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.2",
+        "kanji": "２割引",
+        "component": "",
+        "hiragana": "にわりびき",
+        "enMeaning": "20% discount",
+        "idMeaning": "Diskon 20%",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.3",
+        "kanji": "引き継ぎ",
+        "component": "",
+        "hiragana": "ひきつぎ",
+        "enMeaning": "Handover / succession",
+        "idMeaning": "Serah terima / pergantian",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.5",
+        "kanji": "偏る",
+        "component": "",
+        "hiragana": "かたよる",
+        "enMeaning": "Be biased / be uneven",
+        "idMeaning": "Berat sebelah / tidak merata",
+        "type": "KK Intransitif"
+    },
+    {
+        "id": "N2.8.6",
+        "kanji": "熟す",
+        "component": "",
+        "hiragana": "こなす",
+        "enMeaning": "Handle / manage / master",
+        "idMeaning": "Menangani / menguasai",
+        "type": "KK Transitif"
+    },
+    {
+        "id": "N2.8.7",
+        "kanji": "成果",
+        "component": "",
+        "hiragana": "せいか",
+        "enMeaning": "Result / achievement",
+        "idMeaning": "Hasil / pencapaian",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.8",
+        "kanji": "班",
+        "component": "",
+        "hiragana": "はん",
+        "enMeaning": "Group / team",
+        "idMeaning": "Kelompok / regu",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.9",
+        "kanji": "班長",
+        "component": "",
+        "hiragana": "はんちょう",
+        "enMeaning": "Team leader / group leader",
+        "idMeaning": "Ketua kelompok / pemimpin regu",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.10",
+        "kanji": "編成",
+        "component": "",
+        "hiragana": "へんせい",
+        "enMeaning": "Formation / organization / composition",
+        "idMeaning": "Pembentukan / susunan / organisasi",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.11",
+        "kanji": "振り分ける",
+        "component": "",
+        "hiragana": "ふりわける",
+        "enMeaning": "Distribute / allocate / assign",
+        "idMeaning": "Membagikan / mengalokasikan",
+        "type": "KK Transitif"
+    },
+    {
+        "id": "N2.8.12",
+        "kanji": "一覧",
+        "component": "",
+        "hiragana": "いちらん",
+        "enMeaning": "List / overview",
+        "idMeaning": "Daftar / ringkasan keseluruhan",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.13",
+        "kanji": "装備",
+        "component": "",
+        "hiragana": "そうび",
+        "enMeaning": "Equipment / gear",
+        "idMeaning": "Peralatan / perlengkapan",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.14",
+        "kanji": "予め",
+        "component": "",
+        "hiragana": "あらかじめ",
+        "enMeaning": "In advance / beforehand",
+        "idMeaning": "Sebelumnya / terlebih dahulu",
+        "type": "Frasa / Klausa"
+    },
+    {
+        "id": "N2.8.15",
+        "kanji": "所持",
+        "component": "",
+        "hiragana": "しょじ",
+        "enMeaning": "Possession / ownership",
+        "idMeaning": "Kepemilikan / penguasaan",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.16",
+        "kanji": "機嫌を取る",
+        "component": "",
+        "hiragana": "きげんをとる",
+        "enMeaning": "Appease / humor someone",
+        "idMeaning": "Menghibur",
+        "type": "Frasa / Klausa"
+    },
+    {
+        "id": "N2.8.17",
+        "kanji": "通行止め",
+        "component": "",
+        "hiragana": "つうこうどめ",
+        "enMeaning": "Road closure / no passage",
+        "idMeaning": "Penutupan jalan / dilarang melintas",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.18",
+        "kanji": "侵略",
+        "component": "",
+        "hiragana": "しんりゃく",
+        "enMeaning": "Invasion / aggression",
+        "idMeaning": "Invasi / agresi",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.19",
+        "kanji": "成果主義",
+        "component": "",
+        "hiragana": "せいかしゅぎ",
+        "enMeaning": "Performance-based system",
+        "idMeaning": "Sistem berbasis pencapaian",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.21",
+        "kanji": "副業",
+        "component": "",
+        "hiragana": "ふくぎょう",
+        "enMeaning": "Side job / secondary occupation",
+        "idMeaning": "Pekerjaan sampingan",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.22",
+        "kanji": "潰れる",
+        "component": "",
+        "hiragana": "つぶれる",
+        "enMeaning": "Collapse / be crushed / go bankrupt",
+        "idMeaning": "Hancur / remuk / bangkrut",
+        "type": "KK Intransitif"
+    },
+    {
+        "id": "N2.8.23",
+        "kanji": "解決策",
+        "component": "",
+        "hiragana": "かいけつさく",
+        "enMeaning": "Solution / solution plan",
+        "idMeaning": "Solusi / cara penyelesaian",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.24",
+        "kanji": "在庫",
+        "component": "",
+        "hiragana": "ざいこ",
+        "enMeaning": "Stock / inventory",
+        "idMeaning": "Stok / persediaan barang",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.25",
+        "kanji": "惣菜",
+        "component": "",
+        "hiragana": "そうざい",
+        "enMeaning": "Prepared food / side dishes",
+        "idMeaning": "Makanan siap saji / lauk-pauk",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.27",
+        "kanji": "綱",
+        "component": "",
+        "hiragana": "つな",
+        "enMeaning": "Rope / thick cord",
+        "idMeaning": "Tali besar / tambang",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.28",
+        "kanji": "師匠",
+        "component": "",
+        "hiragana": "ししょう",
+        "enMeaning": "Master / mentor",
+        "idMeaning": "Guru / master / pembimbing",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.29",
+        "kanji": "素早い",
+        "component": "",
+        "hiragana": "すばやい",
+        "enMeaning": "Quick / swift / nimble",
+        "idMeaning": "Cepat / gesit / tangkas",
+        "type": "Kata Sifat い"
+    },
+    {
+        "id": "N2.8.30",
+        "kanji": "進行",
+        "component": "",
+        "hiragana": "しんこう",
+        "enMeaning": "Progress / advancement / proceeding",
+        "idMeaning": "Kemajuan / perkembangan / jalannya sesuatu",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.31",
+        "kanji": "戦闘",
+        "component": "",
+        "hiragana": "せんとう",
+        "enMeaning": "Battle / combat",
+        "idMeaning": "Pertempuran / peperangan",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.32",
+        "kanji": "中断",
+        "component": "",
+        "hiragana": "ちゅうだん",
+        "enMeaning": "Interruption / suspension",
+        "idMeaning": "Penghentian sementara / interupsi",
+        "type": "Kata Benda"
+    },
+    "==============================N3==============================",
+    {
+        "id": "N2.8.33",
+        "kanji": "偶々",
+        "component": "",
+        "hiragana": "たまたま",
+        "enMeaning": "By chance / accidentally",
+        "idMeaning": "Kebetulan / secara tidak sengaja",
+        "type": "Frasa / Klausa"
+    },
+    {
+        "id": "N2.8.34",
+        "kanji": "幾つか",
+        "component": "",
+        "hiragana": "いくつか",
+        "enMeaning": "Several / some / a few",
+        "idMeaning": "Beberapa / sejumlah",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.35",
+        "kanji": "地雷",
+        "component": "",
+        "hiragana": "じらい",
+        "enMeaning": "Landmine",
+        "idMeaning": "Ranjau darat",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.36",
+        "kanji": "年配",
+        "component": "",
+        "hiragana": "ねんぱい",
+        "enMeaning": "Elderly / advanced in age",
+        "idMeaning": "Berusia lanjut / orang yang lebih tua",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.38",
+        "kanji": "手さばき",
+        "component": "",
+        "hiragana": "てさばき",
+        "enMeaning": "Skillful handling / dexterity",
+        "idMeaning": "Ketangkasan tangan / keterampilan mengolah sesuatu",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.39",
+        "kanji": "拍手",
+        "component": "",
+        "hiragana": "はくしゅ",
+        "enMeaning": "Applause / clapping",
+        "idMeaning": "Tepuk tangan",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.41",
+        "kanji": "修業",
+        "component": "",
+        "hiragana": "しゅぎょう",
+        "enMeaning": "Training / apprenticeship / learning a skill",
+        "idMeaning": "Pelatihan / magang / menuntut ilmu atau keterampilan",
+        "type": "Kata Benda"
+    },
+    "==============================N4==============================",
+    {
+        "id": "N2.8.43",
+        "kanji": "満開",
+        "component": "",
+        "hiragana": "まんかい",
+        "enMeaning": "Full bloom",
+        "idMeaning": "Mekar sepenuhnya",
+        "type": "Kata Benda"
+    },
+    {
+        "id": "N2.8.45",
+        "kanji": "旦那",
+        "component": "",
+        "hiragana": "だんな",
+        "enMeaning": "Husband / master",
+        "idMeaning": "Suami / tuan",
+        "type": "Kata Benda"
+    },
+    "==============================N5=============================="
+]

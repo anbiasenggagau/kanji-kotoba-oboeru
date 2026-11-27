@@ -64,11 +64,11 @@
   },
   {
     "id": "N2.5.8",
-    "kanji": "宝物館",
+    "kanji": "容赦",
     "component": "",
-    "hiragana": "ほうもつかん",
-    "enMeaning": "Treasure museum",
-    "idMeaning": "Museum harta karun",
+    "hiragana": "ようしゃ",
+    "enMeaning": "Mercy / forgiveness",
+    "idMeaning": "Belas kasihan / ampunan",
     "type": "Kata Benda"
   },
   {
@@ -1009,11 +1009,11 @@
   },
   {
     "id": "N2.5.113",
-    "kanji": "生む/産む",
+    "kanji": "踏まえる",
     "component": "",
-    "hiragana": "うむ",
-    "enMeaning": "Give birth to / produce / create",
-    "idMeaning": "Melahirkan / menghasilkan / menciptakan",
+    "hiragana": "ふまえる",
+    "enMeaning": "Take into account / be based on",
+    "idMeaning": "Mempertimbangkan / berdasarkan",
     "type": "KK Transitif"
   },
   {
