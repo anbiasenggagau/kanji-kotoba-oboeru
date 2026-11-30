@@ -2023,5 +2023,50 @@
     "enMeaning": "Hang / suspend",
     "idMeaning": "Menggantungkan",
     "type": "KK Transitif"
+  },
+  {
+    "id": "N2.4.226",
+    "kanji": "素早い",
+    "component": "",
+    "hiragana": "すばやい",
+    "enMeaning": "Quick / swift / nimble",
+    "idMeaning": "Cepat / gesit / tangkas",
+    "type": "Kata Sifat い"
+  },
+  {
+    "id": "N2.4.227",
+    "kanji": "進行",
+    "component": "",
+    "hiragana": "しんこう",
+    "enMeaning": "Advancement / proceeding",
+    "idMeaning": "Kemajuan / perkembangan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.4.228",
+    "kanji": "戦闘",
+    "component": "",
+    "hiragana": "せんとう",
+    "enMeaning": "Battle / combat",
+    "idMeaning": "Pertempuran / peperangan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.4.229",
+    "kanji": "中断",
+    "component": "",
+    "hiragana": "ちゅうだん",
+    "enMeaning": "Interruption / suspension",
+    "idMeaning": "Penghentian sementara / interupsi",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.4.230",
+    "kanji": "改めて",
+    "component": "",
+    "hiragana": "あらためて",
+    "enMeaning": "Another time / again",
+    "idMeaning": "-Kembali",
+    "type": "Frasa / Klausa"
   }
 ]

@@ -1528,5 +1528,50 @@
     "enMeaning": "Sending out / transmitting / posting",
     "idMeaning": "Pengiriman / transmisi / penyebaran informasi",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N3.5.171",
+    "kanji": "拍手",
+    "component": "",
+    "hiragana": "はくしゅ",
+    "enMeaning": "Applause / clapping",
+    "idMeaning": "Tepuk tangan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.5.172",
+    "kanji": "修業",
+    "component": "",
+    "hiragana": "しゅぎょう",
+    "enMeaning": "Training / learning a skill",
+    "idMeaning": "Pelatihan / menuntut ilmu keterampilan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.5.173",
+    "kanji": "大気",
+    "component": "",
+    "hiragana": "たいき",
+    "enMeaning": "Atmosphere",
+    "idMeaning": "Atmosfir",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.5.174",
+    "kanji": "理論",
+    "component": "",
+    "hiragana": "りろん",
+    "enMeaning": "Theory",
+    "idMeaning": "Teori",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.5.175",
+    "kanji": "未成年者",
+    "component": "",
+    "hiragana": "みせいねんしゃ",
+    "enMeaning": "Underage",
+    "idMeaning": "Di bawah umur",
+    "type": "Kata Benda"
   }
 ]

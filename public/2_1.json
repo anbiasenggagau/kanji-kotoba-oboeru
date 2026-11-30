@@ -2023,5 +2023,50 @@
     "enMeaning": "Startup / launching",
     "idMeaning": "Permulaan / menjalankan",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N2.1.226",
+    "kanji": "一覧",
+    "component": "",
+    "hiragana": "いちらん",
+    "enMeaning": "List / overview",
+    "idMeaning": "Daftar / ringkasan keseluruhan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.1.227",
+    "kanji": "装備",
+    "component": "",
+    "hiragana": "そうび",
+    "enMeaning": "Equipment / gear",
+    "idMeaning": "Peralatan / perlengkapan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.1.228",
+    "kanji": "予め",
+    "component": "",
+    "hiragana": "あらかじめ",
+    "enMeaning": "In advance / beforehand",
+    "idMeaning": "Sebelumnya / terlebih dahulu",
+    "type": "Frasa / Klausa"
+  },
+  {
+    "id": "N2.1.229",
+    "kanji": "所持",
+    "component": "",
+    "hiragana": "しょじ",
+    "enMeaning": "Possession / ownership",
+    "idMeaning": "Kepemilikan / penguasaan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.1.230",
+    "kanji": "機嫌を取る",
+    "component": "",
+    "hiragana": "きげんをとる",
+    "enMeaning": "Appease / humor someone",
+    "idMeaning": "Menghibur",
+    "type": "Frasa / Klausa"
   }
 ]

@@ -1978,5 +1978,50 @@
     "enMeaning": "Cold weather / chill / feeling cold",
     "idMeaning": "Udara dingin / menggigil kedinginan",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N2.8.221",
+    "kanji": "成果",
+    "component": "",
+    "hiragana": "せいか",
+    "enMeaning": "Result / achievement",
+    "idMeaning": "Hasil / pencapaian",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.8.222",
+    "kanji": "班",
+    "component": "",
+    "hiragana": "はん",
+    "enMeaning": "Group / team",
+    "idMeaning": "Kelompok / regu",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.8.223",
+    "kanji": "班長",
+    "component": "",
+    "hiragana": "はんちょう",
+    "enMeaning": "Team leader / group leader",
+    "idMeaning": "Ketua kelompok / pemimpin regu",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.8.224",
+    "kanji": "編成",
+    "component": "",
+    "hiragana": "へんせい",
+    "enMeaning": "Formation / composition",
+    "idMeaning": "Pembentukan / susunan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.8.225",
+    "kanji": "振り分ける",
+    "component": "",
+    "hiragana": "ふりわける",
+    "enMeaning": "Distribute / allocate / assign",
+    "idMeaning": "Membagikan / mengalokasikan",
+    "type": "KK Transitif"
   }
 ]

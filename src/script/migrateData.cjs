@@ -4,8 +4,8 @@ const path = require('path');
 const replacement = require("./new.json")
 
 const publicDir = path.join(__dirname, '../../public');
-const kanjiLevel = "2"
-const kanjiVolume = ["5", "6"]
+const kanjiLevel = "3"
+const kanjiVolume = ["4", "5"]
 const kanjiAmount = 5
 
 main2()

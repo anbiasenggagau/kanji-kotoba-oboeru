@@ -2023,5 +2023,50 @@
     "enMeaning": "Trial period / probationary period",
     "idMeaning": "Masa percobaan",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N2.3.226",
+    "kanji": "解決策",
+    "component": "",
+    "hiragana": "かいけつさく",
+    "enMeaning": "Solution / solution plan",
+    "idMeaning": "Solusi / cara penyelesaian",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.3.227",
+    "kanji": "在庫",
+    "component": "",
+    "hiragana": "ざいこ",
+    "enMeaning": "Stock / inventory",
+    "idMeaning": "Stok / persediaan barang",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.3.228",
+    "kanji": "惣菜",
+    "component": "",
+    "hiragana": "そうざい",
+    "enMeaning": "Prepared food / side dishes",
+    "idMeaning": "Makanan siap saji / lauk-pauk",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.3.229",
+    "kanji": "綱",
+    "component": "",
+    "hiragana": "つな",
+    "enMeaning": "Rope / thick cord",
+    "idMeaning": "Tali besar / tambang",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.3.230",
+    "kanji": "師匠",
+    "component": "",
+    "hiragana": "ししょう",
+    "enMeaning": "Master / mentor",
+    "idMeaning": "Guru / master / pembimbing",
+    "type": "Kata Benda"
   }
 ]

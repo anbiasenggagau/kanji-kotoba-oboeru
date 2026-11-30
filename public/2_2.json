@@ -2023,5 +2023,50 @@
     "enMeaning": "Fool / idiot",
     "idMeaning": "Orang bodoh",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N2.2.226",
+    "kanji": "通行止め",
+    "component": "",
+    "hiragana": "つうこうどめ",
+    "enMeaning": "Road closure / no passage",
+    "idMeaning": "Penutupan jalan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.2.227",
+    "kanji": "侵略",
+    "component": "",
+    "hiragana": "しんりゃく",
+    "enMeaning": "Invasion / aggression",
+    "idMeaning": "Invasi / agresi",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.2.228",
+    "kanji": "成果主義",
+    "component": "",
+    "hiragana": "せいかしゅぎ",
+    "enMeaning": "Performance-based system",
+    "idMeaning": "Sistem berbasis pencapaian",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.2.229",
+    "kanji": "副業",
+    "component": "",
+    "hiragana": "ふくぎょう",
+    "enMeaning": "Side job",
+    "idMeaning": "Pekerjaan sampingan",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.2.230",
+    "kanji": "潰れる",
+    "component": "",
+    "hiragana": "つぶれる",
+    "enMeaning": "Collapse / go bankrupt",
+    "idMeaning": "Hancur / remuk / bangkrut",
+    "type": "KK Intransitif"
   }
 ]

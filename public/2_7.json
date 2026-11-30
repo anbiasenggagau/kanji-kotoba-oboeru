@@ -1978,5 +1978,50 @@
     "enMeaning": "Special sale / promotional sale",
     "idMeaning": "Penjualan khusus / obral",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N2.7.221",
+    "kanji": "下書き",
+    "component": "",
+    "hiragana": "したがき",
+    "enMeaning": "Draft / rough copy",
+    "idMeaning": "Draf / tulisan awal",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.7.222",
+    "kanji": "２割引",
+    "component": "",
+    "hiragana": "にわりびき",
+    "enMeaning": "20% discount",
+    "idMeaning": "Diskon 20%",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.7.223",
+    "kanji": "引き継ぎ",
+    "component": "",
+    "hiragana": "ひきつぎ",
+    "enMeaning": "Handover / succession",
+    "idMeaning": "Serah terima / pergantian",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N2.7.224",
+    "kanji": "偏る",
+    "component": "",
+    "hiragana": "かたよる",
+    "enMeaning": "Be biased / be uneven",
+    "idMeaning": "Berat sebelah / tidak merata",
+    "type": "KK Intransitif"
+  },
+  {
+    "id": "N2.7.225",
+    "kanji": "熟す",
+    "component": "",
+    "hiragana": "こなす",
+    "enMeaning": "Handle / manage / master",
+    "idMeaning": "Menangani / menguasai",
+    "type": "KK Transitif"
   }
 ]

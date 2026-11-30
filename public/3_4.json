@@ -1528,5 +1528,50 @@
     "enMeaning": "The same time / simultaneously",
     "idMeaning": "Waktu yang sama / secara bersamaan",
     "type": "Kata Benda"
+  },
+  {
+    "id": "N3.4.171",
+    "kanji": "偶々",
+    "component": "",
+    "hiragana": "たまたま",
+    "enMeaning": "By chance / accidentally",
+    "idMeaning": "Kebetulan / secara tidak sengaja",
+    "type": "Frasa / Klausa"
+  },
+  {
+    "id": "N3.4.172",
+    "kanji": "幾つか",
+    "component": "",
+    "hiragana": "いくつか",
+    "enMeaning": "Several / some / a few",
+    "idMeaning": "Beberapa / sejumlah",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.4.173",
+    "kanji": "地雷",
+    "component": "",
+    "hiragana": "じらい",
+    "enMeaning": "Landmine",
+    "idMeaning": "Ranjau darat",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.4.174",
+    "kanji": "年配",
+    "component": "",
+    "hiragana": "ねんぱい",
+    "enMeaning": "Elderly / advanced in age",
+    "idMeaning": "Berusia lanjut",
+    "type": "Kata Benda"
+  },
+  {
+    "id": "N3.4.175",
+    "kanji": "手さばき",
+    "component": "",
+    "hiragana": "てさばき",
+    "enMeaning": "Skillful handling / dexterity",
+    "idMeaning": "Ketangkasan tangan",
+    "type": "Kata Benda"
   }
 ]
